@@ -16,7 +16,7 @@ colorama==0.4.6
 frozenlist==1.8.0
 future==1.0.0
 gTTS==2.5.4
-idna==3.21
+idna==3.22
 multidict==7.2.1
 nextcord==3.2.0
 packaging==26.4
